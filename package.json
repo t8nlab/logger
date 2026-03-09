@@ -1,0 +1,34 @@
+{
+  "name": "@t8n/logger",
+  "version": "1.0.0",
+  "description": "Structured developer logging utility for TitanPL using native logging API",
+  "types": "index.d.ts",
+  "keywords": [
+    "titanpl",
+    "titan",
+    "logger",
+    "log",
+    "t8n",
+    "titanlogs"
+  ],
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "utils",
+    "LICENSE",
+    "titan.json"
+  ],
+  "license": "ISC",
+  "author": "ezetgalaxy",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@titanpl/core": "^26.17.1",
+    "@titanpl/native": "^2.0.4",
+    "@titanpl/node": "^26.17.1"
+  }
+}

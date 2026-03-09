@@ -1,0 +1,6 @@
+{
+  "name": "@t8n/logger",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Structured developer logging utility for TitanPL using native logging API"
+}
